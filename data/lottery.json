@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T04:37:01.124Z",
+ "generatedAt": "2026-12-11T11:22:26.209Z",
  "lotto": {
   "latest": 1253,
   "source": "official",
@@ -1587,6 +1587,16 @@
     "remainFirst": 0,
     "totalSecond": 24,
     "remainSecond": 11,
+    "asOf": "2026-12-11"
+   },
+   {
+    "game": "speetto1000",
+    "round": 114,
+    "rate": 0,
+    "totalFirst": 12,
+    "remainFirst": 12,
+    "totalSecond": 60,
+    "remainSecond": 60,
     "asOf": "2026-12-11"
    },
    {
