@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T01:56:25.964Z",
+ "generatedAt": "2026-12-24T02:12:23.630Z",
  "lotto": {
   "latest": 1255,
   "source": "official",
@@ -1577,7 +1577,7 @@
  "speetto": {
   "status": "ok",
   "source": "official",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "rows": [
    {
     "game": "speetto2000",
