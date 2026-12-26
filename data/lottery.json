@@ -1,10 +1,23 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T02:00:12.233Z",
+ "generatedAt": "2026-12-26T17:47:52.131Z",
  "lotto": {
-  "latest": 1255,
+  "latest": 1256,
   "source": "official",
   "draws": [
+   {
+    "draw": 1256,
+    "date": "2026-12-26",
+    "numbers": [
+     9,
+     10,
+     15,
+     21,
+     23,
+     40
+    ],
+    "bonus": 28
+   },
    {
     "draw": 1255,
     "date": "2026-12-19",
@@ -771,19 +784,6 @@
      43
     ],
     "bonus": 30
-   },
-   {
-    "draw": 1196,
-    "date": "2025-11-01",
-    "numbers": [
-     8,
-     12,
-     15,
-     29,
-     40,
-     45
-    ],
-    "bonus": 14
    }
   ]
  },
@@ -1577,7 +1577,7 @@
  "speetto": {
   "status": "ok",
   "source": "official",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "rows": [
    {
     "game": "speetto2000",
