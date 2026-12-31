@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T02:07:10.640Z",
+ "generatedAt": "2026-12-31T18:56:14.429Z",
  "lotto": {
   "latest": 1256,
   "source": "official",
@@ -790,8 +790,21 @@
  "pension": {
   "status": "ok",
   "source": "official",
-  "latest": 347,
+  "latest": 348,
   "draws": [
+   {
+    "draw": 348,
+    "date": "2026-12-31",
+    "group": 4,
+    "numbers": [
+     9,
+     1,
+     9,
+     2,
+     2,
+     3
+    ]
+   },
    {
     "draw": 347,
     "date": "2026-12-24",
@@ -1558,37 +1571,14 @@
      3,
      5
     ]
-   },
-   {
-    "draw": 288,
-    "date": "2025-11-06",
-    "group": 5,
-    "numbers": [
-     1,
-     1,
-     2,
-     7,
-     0,
-     3
-    ]
    }
   ]
  },
  "speetto": {
   "status": "ok",
   "source": "official",
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "rows": [
-   {
-    "game": "speetto2000",
-    "round": 70,
-    "rate": 83,
-    "totalFirst": 8,
-    "remainFirst": 0,
-    "totalSecond": 24,
-    "remainSecond": 7,
-    "asOf": "2026-12-25"
-   },
    {
     "game": "speetto1000",
     "round": 114,
@@ -1597,26 +1587,6 @@
     "remainFirst": 10,
     "totalSecond": 60,
     "remainSecond": 52,
-    "asOf": "2026-12-25"
-   },
-   {
-    "game": "speetto1000",
-    "round": 111,
-    "rate": 100,
-    "totalFirst": 11,
-    "remainFirst": 0,
-    "totalSecond": 55,
-    "remainSecond": 8,
-    "asOf": "2026-12-25"
-   },
-   {
-    "game": "speetto500",
-    "round": 48,
-    "rate": 66,
-    "totalFirst": 5,
-    "remainFirst": 3,
-    "totalSecond": 100,
-    "remainSecond": 41,
     "asOf": "2026-12-25"
    }
   ]
