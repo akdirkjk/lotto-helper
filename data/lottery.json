@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T18:56:14.429Z",
+ "generatedAt": "2027-01-01T02:23:22.353Z",
  "lotto": {
   "latest": 1256,
   "source": "official",
@@ -1580,14 +1580,34 @@
   "checkedAt": "2027-01-01",
   "rows": [
    {
+    "game": "speetto2000",
+    "round": 71,
+    "rate": 14,
+    "totalFirst": 8,
+    "remainFirst": 8,
+    "totalSecond": 24,
+    "remainSecond": 24,
+    "asOf": "2027-01-01"
+   },
+   {
     "game": "speetto1000",
     "round": 114,
-    "rate": 43,
+    "rate": 58,
     "totalFirst": 12,
     "remainFirst": 10,
     "totalSecond": 60,
-    "remainSecond": 52,
-    "asOf": "2026-12-25"
+    "remainSecond": 43,
+    "asOf": "2027-01-01"
+   },
+   {
+    "game": "speetto500",
+    "round": 50,
+    "rate": 0,
+    "totalFirst": 6,
+    "remainFirst": 6,
+    "totalSecond": 120,
+    "remainSecond": 120,
+    "asOf": "2027-01-01"
    }
   ]
  }
